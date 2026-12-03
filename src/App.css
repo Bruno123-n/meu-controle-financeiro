@@ -1,0 +1,15 @@
+.aplicacao {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout {
+  display: flex;
+  flex: 1;
+}
+
+.conteudo-principal {
+  flex: 1;
+  background-color: #1f2937;
+}
