@@ -23,13 +23,9 @@
         color 0.2s ease;
     }
 
-    a:hover {
-      background-color: #263449;
-      color: var(--cor-texto);
-    }
-
+    a:hover,
     a.ativo {
-      background-color: #263449;
+      background-color: var(--cor-menu-ativo);
       color: var(--cor-texto);
     }
   }
