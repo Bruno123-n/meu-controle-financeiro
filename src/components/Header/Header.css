@@ -1,0 +1,52 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  background-color: var(--cor-cabecalho);
+  color: var(--cor-texto);
+
+  h1 {
+    font-size: 24px;
+    margin: 0;
+  }
+
+  p {
+    font-size: 14px;
+    color: var(--cor-descricao);
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .perfil {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .iconePerfil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #fff;
+    border-radius: 50px;
+  }
+
+  .informacoesUsuario {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .setaPerfil {
+    font-size: 20px;
+    color: var(--cor-descricao);
+    cursor: pointer;
+  }
+}
