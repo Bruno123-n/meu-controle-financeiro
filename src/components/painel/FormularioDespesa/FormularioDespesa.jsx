@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "./FormularioDespesa.css";
 
 export default function FormularioDespesa({ aoAdicionarDespesa }) {
   const [descricao, setDescricao] = useState("");
@@ -14,9 +15,15 @@ export default function FormularioDespesa({ aoAdicionarDespesa }) {
       alert("Informe um valor maior que zero.");
       return;
     }
-    
+
+    function idAleatorio() {
+      const tempo = Date.now();
+      const aleatorio = Math.random();
+      return tempo + aleatorio
+    }
+
     const objetoDespesas = {
-      id: crypto.randomUUID(),
+      id: idAleatorio(),
       descricao,
       valor: Number(valor),
     };
@@ -28,16 +35,21 @@ export default function FormularioDespesa({ aoAdicionarDespesa }) {
 
   return (
     <section className="formulario-despesa">
-      <h2>Nova despesa</h2>
+      <h2 className="titulo-formulario-despesa">Nova despesa</h2>
+      <label htmlFor="adicionar-despesas">Descrição</label>
       <input
         type="text"
+        className="campo-descricao"
         name="adicionar-despesas"
         id="adicionar-despesas"
         value={descricao}
         onChange={(e) => setDescricao(e.target.value)}
       />
+
+      <label htmlFor="valor-despesas">Valor R$</label>
       <input
         type="number"
+        className="campo-valor"
         name="valor-despesas"
         id="valor-despesas"
         value={valor}
