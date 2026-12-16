@@ -5,11 +5,28 @@
 }
 
 .layout {
+  position: relative;
   display: flex;
   flex: 1;
+}
+
+.overlay {
+  position: absolute;
+  background-color: rgba(20, 20, 20, 0.6);
+  backdrop-filter: blur(3px);
+  inset: 0;
+  z-index: 9;
 }
 
 .conteudo-principal {
   flex: 1;
   background-color: #1f2937;
+  box-sizing: border-box;
+  padding: 24px;
+}
+
+@media (min-width: 601px) {
+  .conteudo-principal {
+    margin-left: 240px;
+  }
 }

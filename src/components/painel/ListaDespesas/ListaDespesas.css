@@ -1,0 +1,77 @@
+section.lista-despesas {
+  display: flex;
+  flex-direction: column;
+
+  .titulo-tabela {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    white-space: nowrap;
+    font-size: 15px;
+  }
+
+  .titulo-tabela p,
+  ul li span {
+    flex: 1;
+  }
+
+  .titulo-tabela p:last-child,
+  ul li span:last-child {
+    text-align: right;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px;
+      border-bottom: 1px solid var(--cor-menu-ativo);
+    }
+  }
+
+  .valor-total {
+    text-align: right;
+    font-size: 22px;
+    font-weight: bold;
+    padding-top: 15px;
+    border-top: 1px solid var(--cor-menu-ativo);
+  }
+}
+
+@media (max-width: 600px) {
+  section.lista-despesas {
+    gap: 10px;
+
+    .titulo-tabela {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      white-space: normal;
+      font-size: 13px;
+    }
+
+    .titulo-tabela p,
+    ul li span {
+      min-width: 0;
+    }
+
+    ul {
+      li {
+        font-weight: 200;
+        font-size: 14px;
+      }
+    }
+
+    .valor-total {
+      font-size: 18px;
+    }
+  }
+}
